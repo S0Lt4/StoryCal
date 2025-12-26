@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advent Calendar</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* Sayfa yenilendiğinde açık kalan kutuların stili */
+        .is-opened {
+            opacity: 0.2 !important;
+            pointer-events: none !important;
+        }
+    </style>
+</head>
+
+<body>
+<div class="snow-container">
+  {% for i in range(50) %}
+    <span class="dot" style="
+      --t: {{ range(0,100)|random / 100 }};
+      --l: {{ range(0,100)|random / 100 }};
+    "></span>
+  {% endfor %}
+</div>
+<style>
+    /* 1. Kutuyu kilitle (tıklanmasın) */
+    .is-opened {
+        pointer-events: none !important;
+        opacity: 1 !important; /* Şeffaflığı zorla %100 yap, renk bozulmasın */
+    }
+
+    /* 2. Rakamları ve resimleri 'görünmez' yap ama kutu yerinde kalsın */
+    .is-opened h1, 
+    .is-opened h2, 
+    .is-opened h3, 
+    .is-opened h4, 
+    .is-opened h5, 
+    .is-opened p, 
+    .is-opened img {
+        visibility: hidden !important;
+    }
+</style>
+
+<div class="calendar-wrapper">
+  <div class="small-box {% if count >= 1 %}is-opened{% endif %}" style="background-color: #2c2c2c;" data-id="1"><h1>01</h1></div>
+  <div class="wide-box {% if count >= 2 %}is-opened{% endif %}" style="background-color: #992500" data-id="2"><img class="cookie" src="/static/img/cookie.png" alt="Cookie"><h3>02</h3> </div>
+  <div class="small-box {% if count >= 3 %}is-opened{% endif %}" style="background-color: #abbc8b" data-id="3"><h2>03</h2></div>
+  <div class="small-box {% if count >= 4 %}is-opened{% endif %}" style="background-color: #e0e0e0" data-id="4"><h2>04</h2></div>
+  <div class="wide-box {% if count >= 5 %}is-opened{% endif %}" style="background-color: #2c2c2c" data-id="5"><img class="hat" src="/static/img/hat.png" alt="hat"><h3>05</h3></div>
+  <div class="small-box {% if count >= 6 %}is-opened{% endif %}" style="background-color:#abbc8b" data-id="6"><h2>06</h2></div>
+  <div class="high-box {% if count >= 7 %}is-opened{% endif %}" style="background-color: #e0e0e0" data-id="7"><img class="tree" src="/static/img/tree.png" alt="tree"><p class="n10">07</p></div>
+  <div class="wide-box {% if count >= 8 %}is-opened{% endif %}" style="background-color: #2c2c2c" data-id="8"><img class="candy" src="/static/img/candy.png" alt="candy"><h3>08</h3></div>
+  <div class="small-box {% if count >= 9 %}is-opened{% endif %}" style="background-color: #e0e0e0" data-id="9"><h2>09</h2></div>
+  <div class="small-box {% if count >= 10 %}is-opened{% endif %}" style="background-color: #2c2c2c" data-id="10"><h1>10</h1></div>
+  <div class="high-box {% if count >= 11 %}is-opened{% endif %}" style="background-color: #992500" data-id="11"><img class="snowman" src="/static/img/snowman.png" alt="snowman"><p class="n9">11</p></div>
+  <div class="small-box {% if count >= 12 %}is-opened{% endif %}" style="background-color: #e0e0e0 " data-id="12"><h2>12</h2></div>
+  <div class="high-box {% if count >= 13 %}is-opened{% endif %}" style="background-color: #2c2c2c" data-id="13"><img class="nutcracker" src="/static/img/nutcracker.png" alt="nutcracker"><p class="n9">13</p></div>
+  
+  <div class="calendar-wrapper1">
+    <div class="small-box1 {% if count >= 14 %}is-opened{% endif %}" style="background-color: #992500" data-id="14"><h1>14</h1></div>
+    <div class="small-box1 {% if count >= 15 %}is-opened{% endif %}" style="background-color: #abbc8b" data-id="15"><h2>15</h2></div>
+    <div class="high-box1 {% if count >= 16 %}is-opened{% endif %}" style="background-color: #992500" data-id="16"><img class="bell" src="/static/img/bell.png" alt="bell"><p class="n8">16</p></div>
+    <div class="small-box-spec {% if count >= 17 %}is-opened{% endif %}" style="background-color: #e0e0e0" data-id="17"><h2>17</h2></div>
+    <div class="high-box-spec {% if count >= 18 %}is-opened{% endif %}" style="background-color: #2c2c2c" data-id="18"><img class="sock" src="/static/img/sock2.png" alt="sock"><p class="n7">18</p></div>
+  </div>
+
+  <div class="calendar-wrapper2">
+    <div class="small-box2 {% if count >= 19 %}is-opened{% endif %}" style="background-color: #2c2c2c" data-id="19"><h1>19</h1></div>
+    <div class="wide-box2 {% if count >= 20 %}is-opened{% endif %}" style="background-color: #e0e0e0 " data-id="20"><img class="cat" src="/static/img/christmascat.png" alt="cat"><h4>20</h4></div>
+    <div class="wide-box-spec {% if count >= 21 %}is-opened{% endif %}" style="background-color: #2c2c2c" data-id="21"><img class="gift" src="/static/img/gifts.png" alt="gift"><h5>21</h5></div>
+    <div class="small-box-spec2 {% if count >= 22 %}is-opened{% endif %}" style="background-color: #abbc8b" data-id="22"><h2>22</h2></div>
+  </div>
+
+  <div class="info-card-container">
+      <div class="info-card">
+          <div class="info-section" style="background-color:#992500">
+              <img class="sezar1" src="/static/img/sezar1.png" alt="sezar">
+              <small>TOPLAM HEDİYE</small>
+              <div class="info-value"><span id="gift-count">{{ count }}</span> / 22</div>
+          </div>
+
+          <div class="info-section main-info" style="background-color:#2c2c2c">
+              <div class="info-card1">
+                  <div id="timer-display"></div>
+                  <div id="countdown-subtext"> 
+                      <img class="flower" src="/static/img/flower.png" alt="flower">
+                      Tarih: <span id="next-box-id">{{ count + 1 if count < 22 else 'Tamamlandı' }}</span>. Gün
+                  </div>
+              </div>
+          </div>
+
+          <div class="info-section" style="background-color:#e0e0e0">
+              <small style="color: #2c2c2c;">Kalan süre</small>
+              <img class="leaves" src="/static/img/leaves1.png" alt="leaves">
+              <div class="info-value" id="remaining-time-display" style="color: #2c2c2c;">Hazır</div>
+          </div>
+
+          <div class="reward-square" id="final-reward-square" style="display: none; cursor: pointer;">
+              <div id="trigger-download" style="width: 100%; height: 100%;">
+                  <img src="/static/img/last-tree.png" class="last-tree">
+                  <img src="/static/img/snowground.png" class="snowground">
+                  <img src="/static/img/sign.png" class="sign">
+                  <img src="/static/img/uralive.png" class="uralive">
+                  <div class="overlay-text" style="color: #e0e0e0;">Bitirdin..</div>
+              </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+<script>
+    const boxes = document.querySelectorAll('.small-box, .wide-box, .high-box, .small-box1, .high-box1, .small-box-spec, .high-box-spec, .small-box2, .wide-box2, .wide-box-spec, .small-box-spec2');
+    const timerDisplay = document.getElementById('timer-display');
+    const giftCountSpan = document.getElementById('gift-count');
+    const timeDisplay = document.getElementById('remaining-time-display');
+    const nextBoxIdSpan = document.getElementById('next-box-id');
+    const rewardBox = document.getElementById('final-reward-square');
+    let timerInterval;
+
+    window.addEventListener('DOMContentLoaded', () => {
+        const count = parseInt(giftCountSpan.innerText);
+        if (count >= 22 && rewardBox) {
+            rewardBox.style.display = 'block';
+        }
+    });
+
+    function startTimer(seconds) {
+        clearInterval(timerInterval); 
+        function updateDisplay() {
+            if (seconds <= 0) {
+                clearInterval(timerInterval);
+                timerDisplay.style.color = "#e0e0e0";
+                if(timeDisplay) {
+                    timeDisplay.innerText = "HAZIR";
+                    timeDisplay.style.color = "#2c2c2c";
+                }
+                return;
+            }
+            timerDisplay.innerText = "Bekle: " + seconds + " sn";
+            if(timeDisplay) {
+                timeDisplay.innerText = seconds + " sn";
+            }
+            seconds--;
+        }
+        updateDisplay();
+        timerInterval = setInterval(updateDisplay, 1000);
+    }
+
+    boxes.forEach(box => {
+        box.addEventListener('click', function() {
+            if (this.classList.contains('is-opened')) return;
+
+            const boxId = this.getAttribute('data-id');
+            const currentOpened = parseInt(giftCountSpan.innerText);
+
+            if (parseInt(boxId) !== currentOpened + 1) {
+                timerDisplay.innerText = "Sıradaki kutu " + (currentOpened + 1) + " olmalı! ";
+                return;
+            }
+
+            fetch(`/add_gift/${boxId}`, { method: 'POST' })
+            .then(response => {
+                if (!response.ok) return response.json().then(err => { throw err; });
+                return response.json();
+            })
+            .then(data => {
+                giftCountSpan.innerText = data.new_count;
+                nextBoxIdSpan.innerText = data.next_box > 22 ? "Tamamlandı" : data.next_box;
+                this.classList.add('is-opened'); 
+                
+                startTimer(1); 
+
+                const link = document.createElement('a');
+                link.href = `/static/img/hikaye/day${boxId}.png`; 
+                link.download = `Inamor_Gun_${boxId}.png`;
+                link.click();
+
+                if (data.new_count >= 22 && rewardBox) {
+                    rewardBox.style.display = 'block';
+                }
+            })
+            .catch(err => {
+                timerDisplay.innerText = err.error;
+                if(err.remaining_seconds) startTimer(err.remaining_seconds);
+            });
+        });
+    });
+
+    const downloadTrigger = document.getElementById('trigger-download');
+    if (downloadTrigger) {
+        downloadTrigger.onclick = function(e) {
+            e.preventDefault();
+            const currentCount = parseInt(giftCountSpan.innerText);
+            if (currentCount >= 22) {
+                const link = document.createElement('a');
+                link.href = '/static/img/lastday.png'; 
+                link.download = 'Inamor_Final_Koleksiyon.png';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            } else {
+                alert("Bileti aktif etmek için " + (22 - currentCount) + " Gün var..");
+            }
+        };
+    }
+</script>
+</body>
+</html>

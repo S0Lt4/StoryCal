@@ -1,0 +1,745 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inder&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Archivo Black', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at center, #1a3c22 0%, #0a140b 100%);
+    overflow-x: hidden;
+    height: 100vh;
+    position: relative;
+}
+.snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index:1;
+}
+
+.dot {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.6;
+}
+
+.dot:nth-child(5n) {
+    width: 4px;
+    height: 4px;
+    opacity: 0.8;
+}
+
+.dot:nth-child(7n) {
+    width: 2px;
+    height: 2px;
+    opacity: 0.4;
+}
+
+.dot {
+    top: calc(100% * var(--t));
+    left: calc(100% * var(--l));
+}
+
+.calendar-wrapper{
+    width: 80%;
+    height: 200px;
+    z-index: 4;
+}
+.calendar-wrapper1{
+    width: 80% ; 
+    height:200px;
+    z-index: 4;
+}
+.calendar-wrapper2{
+    width: 2000px ; 
+    height:200px;
+    z-index: 4;
+    height: 509 
+}
+
+
+.small-box {
+    width: 130px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    /* Ortalama Kodları */
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    position: relative;    
+}
+
+.small-box1 {
+    width: 130px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-top: -9em;
+    /* Ortalama Kodları */
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    position: relative;
+}
+
+.small-box2 {
+    width: 130px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-left: -8.8em;
+    margin-top: -13.5em;
+    /* Ortalama Kodları */
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    position: relative;
+}
+
+.small-box-spec {
+    width: 130px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-left: -8em;
+    margin-top: -9em;
+    /* Ortalama Kodları */
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    position: relative;
+}
+
+.small-box-spec2 {
+    width: 130px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-top: -13.5em;
+    margin-left: 9.8em;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    position: relative;
+}
+
+.wide-box {
+    width: 270px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 9;
+    border-radius: 16px;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.wide-box1{
+    width: 270px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 9;
+    border-radius: 16px;
+    margin-top: -45em;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.wide-box2{
+    width: 270px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-top: -13.5em;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.wide-box-spec{
+    width: 270px;
+    height: 130px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-top: -13.5em;
+    margin-left: 9em;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.high-box{
+    width: 130px;
+    height: 270px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+}
+.high-box1{
+    width: 130px;
+    height: 270px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-top: -9em;
+    margin-right: 8.15em;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    
+}
+
+.high-box2{
+    width: 130px;
+    height: 270px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-top: -10em;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+}
+
+.high-box-spec{
+    width: 130px;
+    height: 270px;
+    background-color: #2c2c2c;
+    z-index: 10;
+    border-radius: 16px;
+    margin-top: -9em;
+    margin-left: 9em;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+}
+
+
+.calendar-wrapper{
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    margin-left: 190px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    align-content: start;
+}
+.calendar-wrapper1{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin-left: 140px;
+    
+}
+
+.calendar-wrapper2{
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    margin-left: 140px;
+
+}
+
+.cookie{
+    width: 105px;           /* yarısı */
+    height: 145px;
+    object-fit: cover;
+    clip-path: inset(0 0 30% 0); /* üst yarı */
+    margin-left: 10em;
+    margin-top: 1.8em;
+}
+
+.tree{
+    width: 170px;           /* yarısı */
+    height: 230px;
+    object-fit: cover;
+    margin-top: 5.5em;
+    margin-left: -0.2em;
+}
+
+.hat{
+    width: 100px;           /* yarısı */
+    height: 100px;
+    object-fit: cover;
+    margin-left: 11em;
+    margin-bottom: 1em;
+}
+
+.candy{
+    width: 100px;           /* yarısı */
+    height: 100px;
+    object-fit: cover;
+    clip-path: inset(0 0 40% 0); /* üst yarı */
+    margin-left: 11em;
+    margin-top: 4.5em;
+}
+
+.candy1{
+    width: 100px;           /* yarısı */
+    height: 100px;
+    object-fit: cover;
+    margin-left: 11em;
+    margin-top: 4.5em;
+}
+.snowman{
+    width: 150px;
+    height: 200px;
+    clip-path: inset(0 35% 0 0); /* üst yarı */
+    margin-left: 2.35em;
+    margin-top: 6.5em;
+}
+.nutcracker{
+    width: 150px;
+    height: 200px;
+    margin-top: 6.4em;
+    margin-left: 2em;
+}
+.bell{
+    width: 150px;
+    height: 200px;
+    margin-top: -2.9em;
+    margin-left: 1.7em ;
+}
+
+.cat{
+    width: 140px;
+    height: 180px;
+    margin-left: 8em;
+    margin-top: -1em;
+    clip-path: inset(0 0 20% 0); /* üst yarı */
+}
+.gift{
+    width: 220px;
+    height: 260px;
+    margin-left: 5em;
+    margin-top: -2em;
+}
+
+.sock{
+    width: 110px;
+    height: 160px;
+    margin-left: 2.7em;
+    margin-top: -0.8em;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #e0e0e0;
+    margin: 0; /* Dışarıdan gelen marginleri sıfırla */
+    z-index: 11; /* Yazının resmin üstünde kalması için */
+
+}
+h2{
+    font-size: 2.5rem;
+    color: #2c2c2c;
+    margin: 0; /* Dışarıdan gelen marginleri sıfırla */
+    z-index: 11; /* Yazının resmin üstünde kalması için */
+
+}
+h3{
+    font-size: 2.5rem;
+    display: block;
+    color: #e0e0e0;
+    z-index: 12; /* Yazının resmin üstünde kalması için */
+    margin-top: 1em;
+    margin-left: -5.5em;
+}
+h4{
+    font-size: 2.5rem;
+    display: block;
+    color: #2c2c2c;
+    z-index: 12; /* Yazının resmin üstünde kalması için */
+    margin-top: 1em;
+    margin-left: -5.7em;
+}
+h5{
+    font-size: 2.5rem;
+    display: block;
+    color: #e0e0e0;
+    z-index: 12; /* Yazının resmin üstünde kalması için */
+    margin-top: 1em;
+    margin-left: -6.5em;
+}
+.h6{
+    font-size: 2.5rem;
+    display: block;
+    color: #e0e0e0;
+    z-index: 12; 
+    margin-top: 8em;
+    margin-left: 7.7em;
+}
+.n7 {
+    position: absolute; /* Kutunun içindeki serbest katman yap */
+    bottom: 10px;       /* Kutunun altına sabitle */
+    left: 10px;         /* Kutunun soluna yasla */
+    z-index: 100;       /* En üstte olduğundan emin ol */
+    
+    font-size: 2.5rem;
+    color: #e0e0e0;
+    margin-left: 0.7em;
+    margin-bottom: 0.7em;
+}
+.n8{
+    position: absolute; /* Kutunun içindeki serbest katman yap */
+    bottom: 10px;       /* Kutunun altına sabitle */
+    left: 10px;         /* Kutunun soluna yasla */
+    z-index: 100;       /* En üstte olduğundan emin ol */
+    
+    font-size: 2.5rem;
+    color: #e0e0e0;
+    margin-left: 0.7em;
+    margin-bottom: 0.7em;
+}
+.n9{
+    position: absolute; /* Kutunun içindeki serbest katman yap */
+    bottom: 10px;       /* Kutunun altına sabitle */
+    left: 10px;         /* Kutunun soluna yasla */
+    z-index: 100;       /* En üstte olduğundan emin ol */
+    
+    font-size: 2.5rem;
+    color: #e0e0e0;
+    margin-left: 0.7em;
+    margin-bottom: 4.2em;
+}
+.n10{
+    position: absolute; /* Kutunun içindeki serbest katman yap */
+    bottom: 10px;       /* Kutunun altına sabitle */
+    left: 10px;         /* Kutunun soluna yasla */
+    z-index: 100;       /* En üstte olduğundan emin ol */
+
+    font-size: 2.5rem;
+    color: #2c2c2c;
+    margin-left: 0.7em;
+    margin-bottom: 4.2em;
+}
+/* CSS DOSYASININ EN ALTINA EKLE */
+
+/* 1. Kutu Büyüme Ayarı */
+[class*="-box"] {
+    transition: transform 0.3s ease;
+}
+
+[class*="-box"]:hover {
+    transform: scale(1.05);
+    z-index: 50; 
+}
+
+/* 2. Kar Yağışı Ayarı */
+[class*="-box"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 15;
+    pointer-events: none;
+    border-radius: 16px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    background-image: 
+        radial-gradient(circle at 20% 30%, white 1.5px, transparent 0),
+        radial-gradient(circle at 50% 10%, white 2px, transparent 0),
+        radial-gradient(circle at 80% 40%, white 1px, transparent 0),
+        radial-gradient(circle at 30% 70%, white 1.5px, transparent 0),
+        radial-gradient(circle at 70% 80%, white 2px, transparent 0);
+    background-size: 120px 120px;
+    animation: boxSnowFall 2s linear infinite;
+}
+
+[class*="-box"]:hover::before {
+    opacity: 1;
+}
+
+@keyframes boxSnowFall {
+    from { background-position: 0 0; }
+    to { background-position: 0 120px; }
+}
+
+/* Sadece açılan kutunun içindeki metinleri (rakamları) gizle */
+.is-opened h1, 
+.is-opened h2, 
+.is-opened h3, 
+.is-opened h4, 
+.is-opened h5, 
+.is-opened p {
+    visibility: hidden; /* display:none yerine bunu kullanırsan kutunun boyutu kaymaz */
+}
+
+/* Kutunun kendisine dokunmuyoruz, rengi aynı kalıyor */
+.is-opened {
+    cursor: default;
+    pointer-events: none; /* Tekrar tıklanmasını engeller */
+}
+
+/* Karların (Dot) Rüzgarlı Savrulma Animasyonu */
+.dot {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.6;
+    pointer-events: none;
+    /* Rüzgar efekti için çapraz animasyon */
+    animation: magicalWind var(--speed, 5s) linear infinite;
+    animation-delay: var(--delay, 0s);
+}
+
+@keyframes magicalWind {
+    0% {
+        transform: translate(0, -10px);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.4;
+    }
+    100% {
+        /* Hem aşağı hem de 150px sağa savrularak rüzgar hissi verir */
+        transform: translate(150px, 100vh);
+        opacity: 0;
+    }
+}
+
+/* Sayfanın üzerine çok hafif bir "sis/rüzgar" katmanı */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.02), transparent);
+    animation: windSweep 10s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes windSweep {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+.story-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.story-card {
+    background: #1a1a1a; /* Koyu modern arka plan */
+    border: 4px solid #992500; /* Senin bilet kırmızın */
+    width: 85%;
+    max-width: 450px;
+    padding: 20px;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 0 30px rgba(153, 37, 0, 0.5);
+    border-radius: 5px; /* Daha keskin, ciddi hatlar */
+}
+
+.story-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #992500;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+#story-day-num {
+    font-size: 24px;
+    font-weight: bold;
+    color: #992500;
+}
+
+.story-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#story-text-content {
+    line-height: 1.6;
+    font-size: 17px;
+    text-align: justify;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+/* 1. ANA TAŞIYICI */
+.info-card-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -16em;
+    margin-left: -2em;
+}
+
+.info-card {
+    display: flex;
+    flex-direction: row;
+    gap: 25px; /* Kutular arası nefes payı */
+    justify-content: center;
+    align-items: center;
+}
+/* 2. BİLGİ KUTULARI (TAM MERKEZLENMİŞ) */
+.info-section {
+    font-family: 'Archivo Black', sans-serif;
+    background-color: #992500; /* Kırmızı Tonu */
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Dikeyde tam orta */
+    align-items: center;     /* Yatayda tam orta */
+    text-align: center;      /* Metinleri ortala */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    color: #ffffff; /* Tüm yazılar beyaz */
+}
+
+.info-section:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(153, 37, 0, 0.4);
+}
+
+/* Metin Stilleri */
+.info-section small {
+    color: rgba(255, 255, 255, 0.7); /* Hafif saydam beyaz */
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.info-value {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 5px 0;
+}
+
+/* 3. SÜSLEMELERİN KONUMU */
+.sezar1 {
+    width: 205px;
+    height: 45px;
+    margin-bottom: 20px; /* Yazının hemen üstünde dursun */
+    margin-top: -1em;
+}
+
+.flower, .leaves {
+    width: 60px;
+    height: auto;
+    position: absolute;
+    pointer-events: none;
+}
+
+.flower { bottom: 10px; right: 10px; }
+.leaves { bottom: 10px; left: 10px; }
+
+/* 4. ÖDÜL KARESİ (BİLET) */
+.reward-square {
+    display: none; 
+    width: 200px;
+    height: 200px;
+    position: relative;
+    border-radius: 20px;
+    background-color: #abbc8b;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.overlay-text {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #0a140b;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 12px;
+    padding: 10px 0;
+    text-align: center;
+}
+
+#next-box-id{
+    margin-left: 0.3em;
+
+}
+
+.info-section:hover {
+    transform: translateY(-10px) scale(1.02); /* Hafif yukarı ve öne doğru gelir */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); /* Gölgesi derinleşir */
+    filter: brightness(1.1); /* Rengi hafifçe parlar */
+}
+
+/* Orta kutu (main-info) için özel hover (parlama efekti) */
+.main-info:hover {
+    border-color: #992500; /* Altın rengi çerçeve belirginleşir */
+}
+
+/* Süslemelerin (Sezar, Çiçek, Yaprak) hover sırasındaki hareketi */
+.info-section:hover .sezar1, 
+.info-section:hover .flower, 
+.info-section:hover .leaves {
+    transform: scale(1.15) rotate(5deg); /* Süslemeler de hafifçe büyür ve döner */
+    transition: transform 0.4s ease;
+}
+
+#final-reward-square {
+    z-index: 100; /* Tıklanabilir olması için öne alalım */
+}
+
+.clickable-overlay {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+}
+.last-tree{
+    width: 250px;
+    height: 200px;
+    margin-top: -1.5em;
+    margin-left: -0.7em ;
+}
+
+.snowground{
+    width: 310px;
+    height: 70px;
+    margin-bottom: 10em;
+    margin-top: -2.2em;
+    margin-left: -3em;
+}
+
+.sign{
+    width: 700px;
+    height: 700px;
+}
+
+.uralive{
+    width: 210px;
+    height: 40px;
+    margin-bottom: 10em;
+    margin-top: -2.2em;
+    margin-left: -3em;
+    z-index: 16;
+}
